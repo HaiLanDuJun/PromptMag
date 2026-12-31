@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>promptmag</title>
+<title>PromptMag · 桌面提示词弹夹</title>
 <meta name="description" content="PromptMag — 为 CLI 重度使用者打造的 Windows 桌面提示词弹夹。完全本地运行：零歧义图文强绑定、三种出弹模式（霰弹枪/左轮/手枪）、光标处瞬发直贴、CLI Agent 多任务自动接力。数据 100% 留存在本地，零云端、无登录、无遥测，下载即用。">
 <meta name="keywords" content="PromptMag, 提示词管理, AI提示词, Claude Code, Cursor, Aider, 桌面悬浮窗, 提示词弹夹, 提示词编译器, 开源工具, Windows效率工具">
 <link rel="icon" href="favicon-v2.png" type="image/png">
@@ -1013,6 +1013,12 @@ footer a:hover{color:var(--cyan)}
 .hero-kicker .kick.local{border-color:rgba(52,211,153,.5);color:#6ee7b7;background:rgba(52,211,153,.08)}
 .hero-desc strong{color:#fff;font-weight:800}
 .trust-badges span.hl{border:1px solid rgba(52,211,153,.45);border-radius:999px;padding:5px 12px;background:rgba(52,211,153,.07)}
+
+  /* clay hero loop */
+  .clay-hero{max-width:880px;margin:44px auto 0;border-radius:20px;overflow:hidden;border:1px solid rgba(56,189,248,.28);box-shadow:0 24px 70px rgba(0,0,0,.5),0 0 44px rgba(56,189,248,.12);background:#0b1220}
+  .clay-hero video{display:block;width:100%;height:auto}
+  .clay-hero figcaption{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 18px;font-size:12.5px;color:#94a3b8;border-top:1px solid rgba(56,189,248,.16)}
+  .clay-hero figcaption b{color:#e2e8f0;font-weight:600}
 </style>
 </head>
 <body data-lang="zh">
@@ -1048,13 +1054,13 @@ footer a:hover{color:var(--cyan)}
 <header class="hero"><div class="wrap">
   <div class="version-pill">
     <span class="pulse-dot"></span>
-    <span lang="zh">PromptMag v<span id="verTagPill">1.9.7</span> · 桌面提示词弹夹与多模态自动化套件</span>
-    <span lang="en">PromptMag v<span id="verTagPillEn">1.9.7</span> · Desktop Prompt Magazine &amp; Multimodal Relay</span>
+    <span lang="zh">PromptMag v<span id="verTagPill">1.9.30</span> · 桌面提示词弹夹与多模态自动化套件</span>
+    <span lang="en">PromptMag v<span id="verTagPillEn">1.9.30</span> · Desktop Prompt Magazine &amp; Multimodal Relay</span>
   </div>
 
   <div class="hero-kicker">
-    <span class="kick"><span lang="zh">⌨️ 为 CLI 重度使用者而生</span><span lang="en">⌨️ Built for Heavy CLI Users</span></span>
-    <span class="kick local"><span lang="zh">🔒 完全本地 · 零云端</span><span lang="en">🔒 Fully Local · Zero Cloud</span></span>
+    <span class="kick"><span lang="zh">为 CLI 重度使用者而生</span><span lang="en">Built for Heavy CLI Users</span></span>
+    <span class="kick local"><span lang="zh">完全本地 · 零云端</span><span lang="en">Fully Local · Zero Cloud</span></span>
   </div>
 
   <h1 class="hero-title">
@@ -1069,12 +1075,12 @@ footer a:hover{color:var(--cyan)}
 
   <div class="cta-group">
     <a class="btn-primary" id="mainDownloadBtn" href="https://github.com/HaiLanDuJun/PromptMag/releases/latest" target="_blank" rel="noopener">
-      <span>⬇</span>
+      
       <span lang="zh">免费下载 Windows 版</span>
       <span lang="en">Download Free for Windows</span>
     </a>
     <a class="btn-secondary" href="#demo">
-      <span>⚡</span>
+      
       <span lang="zh">观看真实录屏演示</span>
       <span lang="en">Watch Real Demos</span>
     </a>
@@ -1086,6 +1092,17 @@ footer a:hover{color:var(--cyan)}
     <span><span class="dot">✓</span> <span lang="zh">为 CLI 而生：Claude Code / Gemini CLI / Aider 接力</span><span lang="en">CLI-Native: Claude Code / Gemini CLI / Aider Relay</span></span>
     <span><span class="dot">✓</span> <span lang="zh">提供安装版与绿色便携版</span><span lang="en">Setup &amp; Portable Versions</span></span>
   </div>
+
+  <figure class="clay-hero">
+    <video autoplay muted loop playsinline preload="metadata" poster="./promptmag-clay-poster.jpg" aria-label="Clay magazine ejecting colorful prompt cartridges">
+      <source src="./promptmag-clay-loop.webm" type="video/webm" />
+      <source src="./promptmag-clay-loop.mp4" type="video/mp4" />
+    </video>
+    <figcaption>
+      <span><b><span lang="zh">装好一次，一键瞬发</span><span lang="en">Load once, fire with one key</span></b></span>
+      <span><span lang="zh">Alt+Q 召出 · Alt+V 出弹 · 完全本地</span><span lang="en">Alt+Q summon · Alt+V fire · fully local</span></span>
+    </figcaption>
+  </figure>
 </div></header>
 
 <!-- ==================================================================== -->
@@ -1119,8 +1136,8 @@ footer a:hover{color:var(--cyan)}
     <figure class="gif-card">
       <img src="demo-quickinput.gif" alt="PromptMag quick input window with live magazine sync" loading="lazy">
       <figcaption>
-        <span lang="zh">⌨️ 快捷输入窗 — 热键弹出，弹仓实时同步</span>
-        <span lang="en">⌨️ Quick-input window — hotkey popup with live magazine sync</span>
+        <span lang="zh">快捷输入窗 — 热键弹出，弹仓实时同步</span>
+        <span lang="en">Quick-input window — hotkey popup with live magazine sync</span>
       </figcaption>
     </figure>
   </div>
@@ -1414,7 +1431,7 @@ footer a:hover{color:var(--cyan)}
   </p>
   <div class="cta-group" style="margin-bottom:0;">
     <a class="btn-primary" id="footerDownloadBtn" href="https://github.com/HaiLanDuJun/PromptMag/releases/latest" target="_blank" rel="noopener">
-      <span>⬇</span>
+      
       <span lang="zh">获取最新安装包 (v<span class="foot-ver">1.9.7</span>)</span>
       <span lang="en">Get Latest Release (v<span class="foot-ver">1.9.7</span>)</span>
     </a>
