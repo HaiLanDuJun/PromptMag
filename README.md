@@ -2,7 +2,7 @@
 
 CLI 提示词弹夹。为 Claude Code / Codex / AGY 等 CLI 编码 Agent 设计的桌面悬浮工具：随时捕获提示词与多张截图，编译成无歧义的图文 Prompt，通过多项目弹夹与多 Agent 安全互斥接力实现全自动编码协作。
 
-[English](#english) · [中文](#中文)
+[English](#english) · [中文](#中文) · [快速参考](docs/QUICK_REFERENCE.md)
 
 [![License: MIT](https://img.shields.io/github/license/HaiLanDuJun/PromptMag)](LICENSE) [![Release](https://img.shields.io/github/v/release/HaiLanDuJun/PromptMag)](https://github.com/HaiLanDuJun/PromptMag/releases) ![Platform: Windows](https://img.shields.io/badge/platform-Windows-blue) [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/HaiLanDuJun/badge.svg)](https://hub.xerj.org/contributors/HaiLanDuJun)
 
